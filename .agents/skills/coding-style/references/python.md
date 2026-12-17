@@ -17,7 +17,7 @@ repeated here unless they add language-specific detail.
 
 ## Docstrings
 
-- Use **Google-style** docstrings.
+- Use one consistent docstring style: prefer **Google-style**, or fall back to the project's existing style if it already uses one.
 
 ## Design
 
