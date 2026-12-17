@@ -36,10 +36,8 @@ When language-specific rules contradict general principles, the language-specifi
 
 ## Input Validation and Errors
 
-- **Trust the caller by default**; do not validate inputs preemptively. This convention assumes callers are within the same controlled codebase.
-- When validation is truly needed, do it **at most once at the public interface**, then trust the input.
-- Do not repeat checks internally or add fallbacks for "impossible" cases.
-- Signal errors through the language's error mechanism (exceptions, `Result`, error codes); never overload the normal result path to carry failures.
+- **Trust the caller by default** in controlled code. Validate input only at an **untrusted-input boundary** or when explicitly required, and do required validation once at that boundary.
+- Avoid being defensive about trusted internal inputs: no speculative checks, no silent coercion or modification, and never report failures through the normal result path — use the language's error mechanism.
 
 ## Tests
 
