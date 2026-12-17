@@ -4,7 +4,7 @@ A portable [Agent Skill](https://agentskills.io) — an open standard, not tied 
 any single agent — holding shared coding conventions with per-language details
 under `references/`. See [`SKILL.md`](.agents/skills/coding-style/SKILL.md).
 
-Currently covers Python; more languages (Rust, C++, ...) can be added as new
+Currently covers Python and Rust; more languages (C++, ...) can be added as new
 files under `references/`.
 
 ## Installing
@@ -21,7 +21,8 @@ directory your agent reads, for example:
 └── .agents/skills/coding-style/
         ├── SKILL.md
         └── references/
-            └── python.md
+            ├── python.md
+            └── rust.md
 ```
 
 Supported by many agent products, including Claude Code, Cursor, Gemini CLI,

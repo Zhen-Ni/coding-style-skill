@@ -12,6 +12,7 @@ When language-specific rules contradict general principles, the language-specifi
 ## Language references
 
 - **Python** (`.py`) → `references/python.md`
+- **Rust** (`.rs`) → `references/rust.md`
 
 ## Formatting
 
